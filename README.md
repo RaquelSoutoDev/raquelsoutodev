@@ -86,12 +86,3 @@ Pairing the theory with hands-on projects, because things only really click once
 Personal projects are my playground for everything my day job doesn't cover: that's where Python, data and infrastructure get their hands-on time.
  
 ---
-
- 
-## 📊 GitHub Stats
- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raquelsoutodev&theme=shadow_blue&hide_border=false&layout=compact" alt="Top Languages" height="170" />
-</p>
-</p>
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

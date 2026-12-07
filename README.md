@@ -62,8 +62,7 @@ Pairing the theory with hands-on projects, because things only really click once
 ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Shopify](https://img.shields.io/badge/shopify-%237AB55C.svg?style=for-the-badge&logo=shopify&logoColor=white)
-![Liquid](https://img.shields.io/badge/liquid-%23004999.svg?style=for-the-badge&logo=shopify&logoColor=white)
-![Gorgias](https://img.shields.io/badge/gorgias-%23161616.svg?style=for-the-badge)
+
  
 ### 🧰 Also worked with
  
@@ -85,15 +84,6 @@ Pairing the theory with hands-on projects, because things only really click once
 ## 🚀 Projects
  
 Personal projects are my playground for everything my day job doesn't cover: that's where Python, data and infrastructure get their hands-on time.
- 
-🚧 *The first ones are on their way. They'll show up here as they ship.*
- 
-<!--
-Plantilla para añadir proyectos:
-### 📦 [Nombre del proyecto](https://github.com/raquelsoutodev/repo)
-Qué hace en una frase y qué quería aprender con él.
-`Python` · `Docker` · `PostgreSQL`
--->
  
 ---
 
